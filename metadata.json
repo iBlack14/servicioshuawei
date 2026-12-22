@@ -1,0 +1,6 @@
+{
+  "name": "Huawei Compat",
+  "description": "Diagnóstico nativo GMS/HMS, ubicación GPS y compatibilidad de inDrive para Huawei EMUI 12",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

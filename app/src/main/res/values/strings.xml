@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Huawei Compat</string>
+    <string name="app_full_title">Huawei Play Compatibility</string>
+    <string name="nav_dashboard">Panel</string>
+    <string name="nav_indrive">inDrive</string>
+    <string name="nav_location">Ubicación</string>
+    <string name="nav_history">Historial</string>
+    <string name="action_run_scan">Ejecutar diagnóstico completo</string>
+    <string name="action_scanning">Analizando sistema…</string>
+    <string name="action_open_guide">Guía HMS/GMS y ADB</string>
+    <string name="cd_refresh_scan">Ejecutar diagnóstico del dispositivo</string>
+    <string name="cd_open_guide">Abrir guía de compatibilidad HMS y comandos ADB</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_copy">Copiar</string>
+    <string name="cd_share">Compartir informe</string>
+    <string name="cd_delete">Eliminar registro</string>
+    <string name="cd_compare">Comparar registros</string>
+    <string name="cd_export">Ver y exportar informe</string>
+    <string name="cd_app_logo">Emblema de Huawei Play Compatibility</string>
+</resources>
